@@ -30,8 +30,13 @@ app.get('/home', (req, res) => {
 
 })
 
-app.get('/worldCup', (req, res) => {
+app.get('/worldCups', (req, res) => {
   res.send(worldCup)
+
+})
+
+app.get('/hurray', (req, res) => {
+  res.send('i gat my first API')
 
 })
 
