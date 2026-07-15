@@ -10,7 +10,7 @@ const worldCup = [
   {
     Country: "England",
     player: "harry kane",
-    coach: "Gare john"
+    coach: "Garett john"
   },
   {
     Country: "portugal",
